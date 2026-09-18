@@ -33,8 +33,7 @@ I’m passionate about creating clean, modern, and user-friendly applications. I
 `Git` · `GitHub` · `Docker` · `GitHub Actions` · `AWS (Basics)`
 
 **Other Tools**
-
-`Postman` · `Figma` · `VS Code` · `NPM` · `Yarn`
+ `Figma` · `VS Code` · `NPM` · `Yarn`
 
 📱 **Current Focus**
 
@@ -43,7 +42,6 @@ I’m actively working on:
 * Developing **complete React Native apps**
 * Building **custom backend APIs** with Node.js
 * Enhancing **UI/UX** using modern design tools
-* Learning **real-time communication** (Sockets)
 * Exploring **cloud deployment & DevOps fundamentals**
 
 
@@ -53,13 +51,13 @@ I’m actively working on:
 * 💼 LinkedIn: *Add your link here*
 * 🌐 Portfolio: *Add your website link here (optional)*
 
-🎯 **Goals for 2025**
+🎯 **Goals for 2026**
 
-* 🚀 Build & deploy **3 full mobile apps**
+* 🚀 Build & deploy **6 full mobile apps**
 * ☁️ Become strong in **backend + cloud technologies**
 * 🧩 Contribute to **open-source projects**
-* 📱 Learn advanced **React Native architectures**
-* 🐳 Become comfortable with **Docker & CI/CD pipelines**
+* 📱 Learn advanced **React-Native
+* 🐳 Become comfortable with **Docker & CI/CD pipelines & AI integration**
 
 ✨ **Thanks for visiting my GitHub!**
 
